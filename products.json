@@ -1,0 +1,48 @@
+{
+  "clothing": [
+    {
+      "id": 1,
+      "name": "Jordan Flight Heritage",
+      "description": "Мужская худи",
+      "price": "34 999 KZT",
+      "image": "./images/1d35c03b-2b80-41c7-a3a3-78ab30e61e74.webp"
+    },
+    {
+      "id": 2,
+      "name": "Jordan Essentials",
+      "description": "Женская флисовая худи",
+      "price": "44 599 KZT",
+      "image": "./images/fee0115b-8341-4e9a-a4c8-82ce5303f06a.webp"
+    },
+    {
+      "id": 3,
+      "name": "Jordan Jumpman",
+      "description": "Мужские брюки",
+      "price": "39 299 KZT",
+      "image": "./images/567ec3aa-2f47-428b-9595-0e381aa9f866.webp"
+    }
+  ],
+  "shoes": [
+    {
+      "id": 4,
+      "name": "Air Jordan 1 Mid",
+      "description": "Обувь",
+      "price": "53 999 KZT",
+      "image": "./imagesforshoes/6bf47533-8f67-4614-b0e2-4c5b8ccce1bc.webp"
+    },
+    {
+      "id": 5,
+      "name": "Jordan Max Aura 3",
+      "description": "Обувь",
+      "price": "40 599 KZT",
+      "image": "./imagesforshoes/8a68eba9-c22c-45dd-af27-a70ff360b652.webp"
+    },
+    {
+      "id": 6,
+      "name": "Air Jordan XXXVI “First Light”",
+      "description": "Баскетбольная обувь",
+      "price": "79 299 KZT",
+      "image": "./imagesforshoes/c0442a34-0b88-46db-b12c-8865b028dc1f.webp"
+    }
+  ]
+}
